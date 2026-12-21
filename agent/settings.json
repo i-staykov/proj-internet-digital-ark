@@ -42,7 +42,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"${CLAUDE_PROJECT_DIR:-.}/scripts/agents/rails.py\"",
+            "command": "python3 \"$HOME/ark/scripts/agents/rails.py\"",
             "timeout": 60
           }
         ]
